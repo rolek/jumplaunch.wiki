@@ -11,7 +11,7 @@ JumpLaunch is a missing link between taskbar and user. It is a simple program th
 
 Download here:	[release:36218](release_36218)
 
-[[https://github.com/rolek/repository/blob/master/docs/Home_mainWindow.png|alt=Main window]]
+[[https://github.com/rolek/jumplaunch/blob/master/docs/Home_mainWindow.png|alt=Main window]]
 
 ![Main window](httpjumplaunch/docs/Home_mainWindow.png)
 Main window
